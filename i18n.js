@@ -187,10 +187,16 @@
 
   const releaseCopy = {
     en: {
-      downloadMetaDescription: "Review the Windows desktop edition v1.2.21 installer, SHA-256, and unsigned-release notice before downloading DL-Merge-In.",
+      downloadMetaDescription: "Review the Windows desktop edition v1.2.22 installer, SHA-256, and unsigned-release notice before downloading DL-Merge-In.",
       downloadUpgradeNote: "Use this Setup.exe for a new installation. Existing update-capable Desktop installations can receive the signed update in the app.",
-      unsignedBody2: "If a warning appears, verify the download source, file name, version, and SHA-256 before proceeding. If anything does not match or you are unsure, do not run the file. Recheck the <a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.21\">Release page</a> and this page.",
+      unsignedBody2: "If a warning appears, verify the download source, file name, version, and SHA-256 before proceeding. If anything does not match or you are unsure, do not run the file. Recheck the <a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.22\">Release page</a> and this page.",
       releaseOverviewLabel: "Overview", releaseChangesLabel: "Changes", releaseNotesLabel: "Notes", releaseLink: "Open GitHub Release",
+      release22Title: "v1.2.22",
+      release22Date: "Released November 29, 2026 (JST)",
+      release22Overview: "Improves Windows setup and update recovery, and changes the FFmpeg download source for new installations.",
+      release22Change1: "Windows Setup detects files in use and stops before copying files.",
+      release22Change2: "When an inconsistency is detected after an update, the app verifies the backup and recovers automatically.",
+      release22Change3: "New installations download FFmpeg from the official GitHub mirror for the pinned version.",
       release21Title: "v1.2.21",
       release21Date: "Released November 21, 2026 (JST)",
       release21Overview: "Copy source-page URLs from Download Manager, with updates to Settings and Help.",
@@ -219,10 +225,16 @@
       release110Title: "v1.1.0", release110Date: "2026年8月23日公開", release110Overview: "Windows向けデスクトップ版の配布リリースです。", release110Change1: "Chromeを標準対応とし、セットアップ時の選択でMicrosoft Edgeにも対応します。", release110Notes: "セットアップ後は拡張機能を一度手動で読み込みます。インストーラーは未署名で、初回利用時にDeno、FFmpeg、yt-dlpを取得する場合があります。"
     },
     ja: {
-      downloadMetaDescription: "DL名人 Windowsデスクトップ版 v1.2.21 のダウンロード前の確認事項です。",
+      downloadMetaDescription: "DL名人 Windowsデスクトップ版 v1.2.22 のダウンロード前の確認事項です。",
       downloadUpgradeNote: "新規インストールにはこのSetup.exeを使用してください。既存の更新対応デスクトップ版は、アプリ内の「更新」から署名済みの更新を受け取れます。",
-      unsignedBody2: "警告が表示された場合は、先に進む前にダウンロード元、ファイル名、バージョン、SHA-256を確認してください。確認できない場合や少しでも不安がある場合は、実行せずに<a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.21\">Releaseページ</a>と本ページの情報を再確認してください。",
+      unsignedBody2: "警告が表示された場合は、先に進む前にダウンロード元、ファイル名、バージョン、SHA-256を確認してください。確認できない場合や少しでも不安がある場合は、実行せずに<a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.22\">Releaseページ</a>と本ページの情報を再確認してください。",
       releaseOverviewLabel: "概要", releaseChangesLabel: "変更内容", releaseNotesLabel: "注意事項", releaseLink: "GitHub Releaseを開く",
+      release22Title: "v1.2.22",
+      release22Date: "2026年11月29日公開（JST）",
+      release22Overview: "Windows セットアップと更新時の復旧を改善し、新規インストール時の FFmpeg 取得先を変更しました。",
+      release22Change1: "Windows セットアップは使用中のファイルを検出すると、コピーを始める前に停止します。",
+      release22Change2: "更新後に不整合を検出した場合は、復元元を検査して自動復旧します。",
+      release22Change3: "新規インストール時の FFmpeg は、バージョン固定の公式 GitHub ミラーから取得します。",
       release21Title: "v1.2.21",
       release21Date: "2026年11月21日公開（JST）",
       release21Overview: "ダウンロードマネージャーから取得元ページのURLをコピーできるようにし、設定とヘルプを見直しました。",
