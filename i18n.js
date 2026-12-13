@@ -187,10 +187,16 @@
 
   const releaseCopy = {
     en: {
-      downloadMetaDescription: "Review the Windows desktop edition v1.2.24 installer, SHA-256, and unsigned-release notice before downloading DL-Merge-In.",
+      downloadMetaDescription: "Review the Windows desktop edition v1.2.25 installer, SHA-256, and unsigned-release notice before downloading DL-Merge-In.",
       downloadUpgradeNote: "Use this Setup.exe for a new installation. Existing update-capable Desktop installations can receive the signed update in the app.",
-      unsignedBody2: "If a warning appears, verify the download source, file name, version, and SHA-256 before proceeding. If anything does not match or you are unsure, do not run the file. Recheck the <a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.24\">Release page</a> and this page.",
+      unsignedBody2: "If a warning appears, verify the download source, file name, version, and SHA-256 before proceeding. If anything does not match or you are unsure, do not run the file. Recheck the <a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.25\">Release page</a> and this page.",
       releaseOverviewLabel: "Overview", releaseChangesLabel: "Changes", releaseNotesLabel: "Notes", releaseLink: "Open GitHub Release",
+      release25Title: "v1.2.25",
+      release25Date: "Released December 13, 2026 (JST)",
+      release25Overview: "Improved the reliability of first-time setup and updates on Windows.",
+      release25Change1: "If FFmpeg, Deno, or yt-dlp fails to download during initial setup, the app retries using another official source and verifies the file against its expected SHA-256 hash.",
+      release25Change2: "Reduced the risk of an access denied error (code 5) when the browser connector starts while Setup is replacing files.",
+      release25Notes: "Browser connections pause temporarily while Setup installs the update.",
       release24Title: "v1.2.24", release24Date: "Released December 7, 2026 (JST)", release24Overview: "Improves saving downloaded videos and Desktop connections.", release24Change1: "Preserves completed downloads after a browser restart and replay.", release24Change2: "Allows folder saves under heavy recovery traffic and retries failed saves.", release24Change3: "Uses a dedicated local server connection for each Windows user.", release24Change4: "Shows manual extension loading steps and the folder in the Setup guide.",
       release23Title: "v1.2.23",
       release23Date: "Released November 29, 2026 (JST)",
@@ -233,10 +239,16 @@
       release110Title: "v1.1.0", release110Date: "2026年8月23日公開", release110Overview: "Windows向けデスクトップ版の配布リリースです。", release110Change1: "Chromeを標準対応とし、セットアップ時の選択でMicrosoft Edgeにも対応します。", release110Notes: "セットアップ後は拡張機能を一度手動で読み込みます。インストーラーは未署名で、初回利用時にDeno、FFmpeg、yt-dlpを取得する場合があります。"
     },
     ja: {
-      downloadMetaDescription: "DL名人 Windowsデスクトップ版 v1.2.24 のダウンロード前の確認事項です。",
+      downloadMetaDescription: "DL名人 Windowsデスクトップ版 v1.2.25 のダウンロード前の確認事項です。",
       downloadUpgradeNote: "新規インストールにはこのSetup.exeを使用してください。既存の更新対応デスクトップ版は、アプリ内の「更新」から署名済みの更新を受け取れます。",
-      unsignedBody2: "警告が表示された場合は、先に進む前にダウンロード元、ファイル名、バージョン、SHA-256を確認してください。確認できない場合や少しでも不安がある場合は、実行せずに<a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.24\">Releaseページ</a>と本ページの情報を再確認してください。",
+      unsignedBody2: "警告が表示された場合は、先に進む前にダウンロード元、ファイル名、バージョン、SHA-256を確認してください。確認できない場合や少しでも不安がある場合は、実行せずに<a href=\"https://github.com/dl-merge-in/DL-Merge-In/releases/tag/v1.2.25\">Releaseページ</a>と本ページの情報を再確認してください。",
       releaseOverviewLabel: "概要", releaseChangesLabel: "変更内容", releaseNotesLabel: "注意事項", releaseLink: "GitHub Releaseを開く",
+      release25Title: "v1.2.25",
+      release25Date: "2026年12月13日公開（JST）",
+      release25Overview: "Windows版の初回セットアップと更新の安定性を改善しました。",
+      release25Change1: "初回セットアップでFFmpeg、Deno、yt-dlpを取得できない場合は、別の公式配布先から再取得し、SHA-256でファイルが正しいことを確認します。",
+      release25Change2: "Setupで更新中にブラウザー連携プログラムが起動し、ファイルの置き換えがアクセス拒否（コード5）で止まる問題を軽減しました。",
+      release25Notes: "Setupで更新している間は、ブラウザーからの接続が一時的に停止します。",
       release24Title: "v1.2.24", release24Date: "2026年12月7日公開（JST）", release24Overview: "取得済み動画の保存とDesktop版の接続を改善しました。", release24Change1: "ブラウザー再起動後に同じ動画を再生しても、取得済みカードの保存用データを保持します。", release24Change2: "復旧通信が集中していてもフォルダー保存を開始でき、失敗分だけを再試行できます。", release24Change3: "Windowsユーザーごとに専用のローカルサーバーへ接続します。", release24Change4: "Setupガイドに拡張機能の手動読み込み手順とフォルダーを表示します。",
       release23Title: "v1.2.23",
       release23Date: "2026年11月29日公開（JST）",
