@@ -25,7 +25,7 @@
   };
   document.querySelectorAll('[data-map]').forEach(el => {
     const key = el.dataset.map;
-    const value = key === 'help' ? (helpLabels[locale] || helpLabels.en) : t[keys.indexOf(key)];
+    const value = key === 'help' ? (helpLabels[locale] || helpLabels.en) : key === 'chromeWebStore' ? (locale === 'ja' ? 'Chrome ウェブストア ↗' : 'Chrome Web Store ↗') : t[keys.indexOf(key)];
     if (value) el.textContent = value;
   });
 })();
