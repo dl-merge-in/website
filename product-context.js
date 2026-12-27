@@ -6,7 +6,7 @@
   const labels = isJapanese ? {
     desktop: 'デスクトップ版', cws: 'CWS版', home: 'トップ', download: '入手', store: 'ストアで入手', guide: '導入ガイド', history: '更新履歴', scope: '対応範囲', privacy: 'プライバシー', licenses: 'OSSライセンス', other: '他の製品'
   } : {
-    desktop: 'Desktop edition', cws: 'CWS edition', home: 'Home', download: 'Get it', store: 'Get from store', guide: 'Setup guide', history: 'Change history', scope: 'Supported sites', privacy: 'Privacy', licenses: 'Open-source licenses', other: 'Other products'
+    desktop: 'Desktop edition', cws: 'CWS edition', home: 'Home', download: 'Get it', store: 'Get from store', guide: 'Setup guide', history: 'Changelog', scope: 'Supported services', privacy: 'Privacy', licenses: 'Open-source licenses', other: 'Other products'
   };
   const root = isCws ? (path.includes('/cws/changelog/') || path.includes('/cws/privacy/') ? '../../' : '../') : '../';
   const links = isCws ? [
