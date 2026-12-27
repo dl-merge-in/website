@@ -7,6 +7,7 @@
 .editorial-visual{position:relative;margin:0 0 0 32px;padding:22px;border-radius:22px;background:linear-gradient(145deg,#fff0df,#f8dbc1);box-shadow:0 22px 55px #b75e2d1b}
 .editorial-visual:before{content:"";position:absolute;z-index:0;width:140px;height:140px;top:-30px;right:-20px;border-radius:50%;background:#f5bf91;opacity:.5}
 .editorial-visual img{display:block;position:relative;z-index:1;width:100%;max-height:460px;object-fit:contain;object-position:top;border-radius:9px;box-shadow:0 15px 35px #2b241f2b}
+.promo-video{display:block;width:100%;max-width:960px;aspect-ratio:16/9;border:1px solid var(--line);background:#211d19}
 .product-map{padding-top:86px}
 .product-map-card{border-radius:18px}
 .product-map-primary{background:#fff0df}
