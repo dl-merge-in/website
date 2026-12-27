@@ -21,7 +21,7 @@
     en: {
       brand: "DL-Merge-In", home: "Home", navFeatures: "Features", navSupport: "Supported services", navStart: "Get started", navFaq: "FAQ", startFree: "Get it free",
       heroTitle: "Open a page. Choose.<br><em>Save it right there.</em>", heroText: "Open a page as usual. DL-Merge-In lists available video and audio in its side panel, so you can choose what you want and save it without leaving your browser.", downloadDesktop: "Download for Windows", viewStart: "See how to start", browserNote: "Windows · Chrome supported · Edge available during setup",
-      quickTitle: "Start in three steps.", quickLead: "After installation, load the extension in your browser once by following the guide. Then it fits naturally into your normal browsing.",
+      promoKicker: "Watch the film", promoTitle: "DL-Merge-In in 15 seconds", promoLead: "See what DL-Merge-In can do in this 15-second introduction.", quickTitle: "Start in three steps.", quickLead: "After installation, load the extension in your browser once by following the guide. Then it fits naturally into your normal browsing.",
       featuresTitle: "Open a page and find what you can save.", featuresLead: "No copying links into another app. Choose the video or audio you want from the options that appear.", detectTitle: "Open the page and<br>detect available media.", detectBody: "When a page has video or audio, available items appear in the side panel. DL-Merge-In looks broadly for media that can be saved.", qualityTitle: "Choose the quality and format<br>that suit you.", qualityBody: "Check the quality and file type before you save.", queueTitle: "Download multiple files<br>at the same time", queueBody: "Keep multiple downloads organized in a queue, with pinning, speed limits, pause, and resume controls.",
       galleryTitle: "Automatically detect media on the page you are browsing", workflowTitle: "A save option in your everyday browser.", casesTitle: "For the moments you want to keep.", ctaTitle: "More freedom to save<br><em>from your browser.</em>", ctaBody: "The current Windows desktop edition is free, unlimited, and fully featured.", faqTitle: "Frequently asked questions", legal: "Terms, disclaimer and privacy", footerDmr: "DRM-protected content is not supported. Save and use content only in accordance with applicable terms and laws.",
       downloadTitle: "Download the<br><em>installer.</em>", downloadLead: "Windows desktop edition", verifyTitle: "Verify the file", unsignedTitle: "About this unsigned release", installFlowTitle: "After installation", useNoticeTitle: "Important use notice", back: "Back to the introduction",
@@ -332,6 +332,12 @@
       const value = getElementValue(element.dataset.i18n);
       if (value) element.textContent = value;
     });
+    if (locale !== "ja") {
+      document.querySelectorAll("iframe[data-youtube-en]").forEach((frame) => {
+        frame.src = "https://www.youtube-nocookie.com/embed/" + frame.dataset.youtubeEn;
+        frame.title = copy.en.promoTitle;
+      });
+    }
     document.querySelectorAll("[data-i18n-html]").forEach((element) => {
       const value = getElementValue(element.dataset.i18nHtml);
       if (value) element.innerHTML = value;
