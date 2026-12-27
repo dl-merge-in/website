@@ -8,7 +8,7 @@
 .guide-map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:40px 0;border-block:1px solid var(--line);font-size:15px}
 .guide-map a{display:flex;gap:14px;align-items:flex-start;padding:24px 18px;min-width:0}.guide-map a+a{border-left:1px solid var(--line)}.guide-map span{color:var(--green);font-family:'DM Mono',monospace;flex-shrink:0}.guide-map b{overflow-wrap:anywhere}
 .guide-film{display:grid;grid-template-columns:1fr 1.4fr;align-items:center;gap:40px;background:var(--mint);padding:32px;margin-bottom:40px;border:1px solid var(--line)}
-.guide-film video{width:100%;display:block;background:#211d1b;aspect-ratio:16/9}.guide-film p{color:var(--muted)}.guide-film small{font-size:12px;color:var(--muted)}
+.guide-film video,.guide-film iframe{width:100%;border:0;display:block;background:#211d1b;aspect-ratio:16/9}.guide-film p{color:var(--muted)}.guide-film small{font-size:12px;color:var(--muted)}
 .guide-shell h2{font-size:clamp(23px,2.5vw,30px);line-height:1.4;letter-spacing:-.025em;margin:0 0 20px;overflow-wrap:anywhere}
 .guide-steps{max-width:880px;margin:auto}.guide-step{display:grid;grid-template-columns:48px minmax(0,1fr);gap:24px;padding:48px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}
 .step-number{width:44px;height:44px;display:grid;place-items:center;color:var(--green);border:1px solid #dbb39e;border-radius:50%;font:14px 'DM Mono',monospace}
